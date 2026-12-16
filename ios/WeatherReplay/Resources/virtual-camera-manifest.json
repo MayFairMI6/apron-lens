@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "sourceWidth": 2400,
+  "sourceHeight": 1600,
+  "pixelConvention": "pixel-centres-0-to-size-minus-1",
+  "registration": "ORB/RANSAC measured from saved JPEG pixels, reference resized to1200x800",
+  "frames": [
+    {
+      "id": "front",
+      "imageFilename": "virtual-camera-front.jpg",
+      "pixelWidth": 1280,
+      "pixelHeight": 960,
+      "tracked": true,
+      "homography": [
+        0.24904771844305199,
+        0.0013883862078762205,
+        373.29499077596006,
+        0.009639416891279654,
+        0.248095625918662,
+        270.8594270543499,
+        1.0476083283122568e-05,
+        1.0826034944387957e-05,
+        1.0
+      ],
+      "targetsVisible": [
+        "runway-09",
+        "west-apron-lane"
+      ]
+    },
+    {
+      "id": "tilt",
+      "imageFilename": "virtual-camera-tilt.jpg",
+      "pixelWidth": 1280,
+      "pixelHeight": 960,
+      "tracked": true,
+      "homography": [
+        0.29811199515865466,
+        -0.025284944568621213,
+        381.7483524943079,
+        0.08583273670563589,
+        0.26886322021774695,
+        291.09431468108517,
+        0.00010266420343882277,
+        8.086836829513647e-05,
+        1.0
+      ],
+      "targetsVisible": [
+        "runway-09",
+        "west-apron-lane"
+      ]
+    },
+    {
+      "id": "near",
+      "imageFilename": "virtual-camera-near.jpg",
+      "pixelWidth": 1280,
+      "pixelHeight": 960,
+      "tracked": true,
+      "homography": [
+        0.14701464656553204,
+        -0.010103928908541745,
+        424.9040962108824,
+        -0.08428144223253713,
+        0.2082722812267884,
+        321.71332459286043,
+        -9.821863195602351e-05,
+        -4.581671322361359e-05,
+        1.0
+      ],
+      "targetsVisible": [
+        "runway-09",
+        "west-apron-lane"
+      ]
+    },
+    {
+      "id": "partial-cover",
+      "imageFilename": "virtual-camera-partial-cover.jpg",
+      "pixelWidth": 1280,
+      "pixelHeight": 960,
+      "tracked": true,
+      "homography": [
+        0.17171310289838912,
+        0.029407456508580978,
+        361.8033062223212,
+        -0.009000904977332417,
+        0.2434723270472801,
+        297.81491873101425,
+        -6.524519092696195e-05,
+        5.446878589451872e-05,
+        1.0
+      ],
+      "targetsVisible": [
+        "runway-09",
+        "west-apron-lane"
+      ]
+    },
+    {
+      "id": "away",
+      "imageFilename": "virtual-camera-away.jpg",
+      "pixelWidth": 1280,
+      "pixelHeight": 960,
+      "tracked": false,
+      "homography": null,
+      "targetsVisible": []
+    },
+    {
+      "id": "reacquire",
+      "imageFilename": "virtual-camera-reacquire.jpg",
+      "pixelWidth": 1280,
+      "pixelHeight": 960,
+      "tracked": true,
+      "homography": [
+        0.2679089156421606,
+        -0.0679573134597775,
+        438.25112147193715,
+        0.0874308695822992,
+        0.19981245064557615,
+        214.1571833022484,
+        7.665893592359088e-05,
+        -5.7099608971204365e-05,
+        1.0
+      ],
+      "targetsVisible": [
+        "runway-09",
+        "west-apron-lane"
+      ]
+    }
+  ]
+}

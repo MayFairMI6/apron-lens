@@ -1,0 +1,232 @@
+{
+  "kind": "authored-weather-print-placement-review",
+  "sourceSha256": {
+    "backend/surface_queue_variations.py": "ee7359ad066231ffd33a162b8c1d7f75f37ac5dd37a4c4606701b0f2839c4849",
+    "backend/turnaround_variations.py": "98c0aec7723d4072da97171b5c3ecc70dfcaec00f9834a46d4fd55800ce372f7",
+    "unity/SurfaceSafetyCoach/Assets/SurfaceSafety/Editor/CustomHeathrowEnvironment.cs": "73fdf4c086ee7c97fe3aab365acd10a2881da46e2e51a211b33f37ed847dabb1"
+  },
+  "physicalSizeMetres": [
+    0.24,
+    0.16
+  ],
+  "sourceExtentMetres": {
+    "x": [
+      -1000.0,
+      1000.0
+    ],
+    "z": [
+      -650.0,
+      683.3333333333334
+    ]
+  },
+  "scaleDenominator": 8333.333333333334,
+  "formulas": {
+    "u": "(xMetres+1000)/2000",
+    "v": "(683.333333333-zMetres)/1333.333333333",
+    "anchorX": ".24*(u-.5)",
+    "anchorZ": ".16*(v-.5)"
+  },
+  "runway09": {
+    "sourceMetres": [
+      [
+        -900.0,
+        -422.5
+      ],
+      [
+        900.0,
+        -422.5
+      ],
+      [
+        900.0,
+        -377.5
+      ],
+      [
+        -900.0,
+        -377.5
+      ]
+    ],
+    "normalized": [
+      [
+        0.05,
+        0.829375
+      ],
+      [
+        0.95,
+        0.829375
+      ],
+      [
+        0.95,
+        0.795625
+      ],
+      [
+        0.05,
+        0.795625
+      ]
+    ],
+    "arImageAnchorMetres": [
+      [
+        -0.108,
+        0.0,
+        0.0527
+      ],
+      [
+        0.10799999999999998,
+        0.0,
+        0.0527
+      ],
+      [
+        0.10799999999999998,
+        0.0,
+        0.04730000000000001
+      ],
+      [
+        -0.108,
+        0.0,
+        0.04730000000000001
+      ]
+    ]
+  },
+  "westApronLane": {
+    "sourceMetres": [
+      [
+        -170.0,
+        -41.0
+      ],
+      [
+        -25.0,
+        -41.0
+      ],
+      [
+        -25.0,
+        -9.0
+      ],
+      [
+        -170.0,
+        -9.0
+      ]
+    ],
+    "normalized": [
+      [
+        0.415,
+        0.54325
+      ],
+      [
+        0.4875,
+        0.54325
+      ],
+      [
+        0.4875,
+        0.51925
+      ],
+      [
+        0.415,
+        0.51925
+      ]
+    ],
+    "arImageAnchorMetres": [
+      [
+        -0.020400000000000005,
+        0.0,
+        0.006920000000000002
+      ],
+      [
+        -0.0030000000000000027,
+        0.0,
+        0.006920000000000002
+      ],
+      [
+        -0.0030000000000000027,
+        0.0,
+        0.0030799999999999985
+      ],
+      [
+        -0.020400000000000005,
+        0.0,
+        0.0030799999999999985
+      ]
+    ]
+  },
+  "westApronLaneLabel": {
+    "normalized": [
+      [
+        0.28,
+        0.505
+      ],
+      [
+        0.405,
+        0.505
+      ],
+      [
+        0.405,
+        0.535
+      ],
+      [
+        0.28,
+        0.535
+      ]
+    ],
+    "text": "West apron lane",
+    "physicalSizeMillimetres": [
+      30.0,
+      4.8
+    ]
+  },
+  "physicalLaneSizeMillimetres": [
+    17.4,
+    3.84
+  ],
+  "winterFeederNote": "Pushback ends at(-45,-45)m, and the initial20m-radius turn lies partly outside the32m taxi strip before joining the straight west leg. It remains within the broader concrete apron.",
+  "standCenters": [
+    {
+      "stand": "A",
+      "sourceMetres": [
+        -45.0,
+        40.0
+      ],
+      "normalized": [
+        0.4775,
+        0.4825
+      ],
+      "anchorMetres": [
+        -0.005400000000000005,
+        0.0,
+        -0.0028000000000000026
+      ]
+    },
+    {
+      "stand": "B",
+      "sourceMetres": [
+        35.0,
+        40.0
+      ],
+      "normalized": [
+        0.5175,
+        0.4825
+      ],
+      "anchorMetres": [
+        0.00419999999999999,
+        0.0,
+        -0.0028000000000000026
+      ]
+    },
+    {
+      "stand": "C",
+      "sourceMetres": [
+        115.0,
+        40.0
+      ],
+      "normalized": [
+        0.5575,
+        0.4825
+      ],
+      "anchorMetres": [
+        0.013799999999999998,
+        0.0,
+        -0.0028000000000000026
+      ]
+    }
+  ],
+  "mappingNote": "Source +Z is image up. ARImageAnchor local +Z is image down under the SCNPlane X=-pi/2 convention.",
+  "limits": "Source geometry check only. West lane rectangle is an authored selection subarea, not a mapped operational boundary. User-approved final print and physical camera registration remain separate checks.",
+  "passed": true
+}

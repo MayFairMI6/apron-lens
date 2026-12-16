@@ -1,0 +1,902 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "weather_runway_queues",
+      "title": "Fog on Runway 09",
+      "duration": 3600,
+      "defaultAircraftId": "A2",
+      "aircraft": [
+        {
+          "id": "A1",
+          "flightInstance": "TRN101"
+        },
+        {
+          "id": "A2",
+          "flightInstance": "TRN102"
+        },
+        {
+          "id": "A3",
+          "flightInstance": "TRN103"
+        },
+        {
+          "id": "A4",
+          "flightInstance": "TRN104"
+        }
+      ],
+      "reports": [
+        {
+          "id": "Q001",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-sequencing",
+          "message": "The original plan lists TRN101 for departure via Runway 09 at 00:35 scenario time. Stand A is planned. The schedule gives no movement authority.",
+          "eventTime": 0.0,
+          "receiptTime": 0.0,
+          "facts": [
+            {
+              "property": "route",
+              "value": "planned departure via Runway 09 at 00:35 scenario time"
+            }
+          ]
+        },
+        {
+          "id": "Q006",
+          "aircraftId": "A3",
+          "flightInstance": "TRN103",
+          "source": "exercise-sequencing",
+          "message": "The original plan lists TRN103 for departure via Runway 09 at 06:20 scenario time. Stand B is planned. The schedule gives no movement authority.",
+          "eventTime": 0.0,
+          "receiptTime": 0.0,
+          "facts": [
+            {
+              "property": "route",
+              "value": "planned departure via Runway 09 at 06:20 scenario time"
+            }
+          ]
+        },
+        {
+          "id": "Q013",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-sequencing",
+          "message": "The original plan lists TRN102 for arrival via Runway 09 at 05:45 scenario time. Stand B is planned. The schedule gives no movement authority.",
+          "eventTime": 0.0,
+          "receiptTime": 0.0,
+          "facts": [
+            {
+              "property": "route",
+              "value": "planned arrival via Runway 09 at 05:45 scenario time"
+            }
+          ]
+        },
+        {
+          "id": "Q024",
+          "aircraftId": "A4",
+          "flightInstance": "TRN104",
+          "source": "exercise-sequencing",
+          "message": "The original plan lists TRN104 for arrival via Runway 09 at 06:50 scenario time. Stand A is planned. The schedule gives no movement authority.",
+          "eventTime": 0.0,
+          "receiptTime": 0.0,
+          "facts": [
+            {
+              "property": "route",
+              "value": "planned arrival via Runway 09 at 06:50 scenario time"
+            }
+          ]
+        },
+        {
+          "id": "Q002",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-sequencing",
+          "message": "TRN101 is waiting at its stand in the departure queue.",
+          "eventTime": 35.0,
+          "receiptTime": 43.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "waiting at its stand in the departure queue"
+            }
+          ]
+        },
+        {
+          "id": "Q003",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-tower",
+          "message": "The exercise tower authorises the next departure movement for TRN101 via Runway 09. TRN101 may push back and taxi for this departure sequence.",
+          "eventTime": 44.0,
+          "receiptTime": 45.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "exercise departure released for Runway 09"
+            }
+          ]
+        },
+        {
+          "id": "Q004",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-ground-control",
+          "message": "TRN101 begins pushback from Stand A.",
+          "eventTime": 45.0,
+          "receiptTime": 47.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "pushback from Stand A",
+              "supersedes": [
+                "Q002:movement_status"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q005",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-tower",
+          "message": "TRN101 has departed Runway 09 and is climbing.",
+          "eventTime": 287.984,
+          "receiptTime": 289.984,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "departed Runway 09 and climbing",
+              "supersedes": [
+                "Q002:movement_status",
+                "Q004:movement_status"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q008",
+          "aircraftId": "A3",
+          "flightInstance": "TRN103",
+          "source": "exercise-tower",
+          "message": "The exercise tower confirms low-visibility restrictions. The runway plan changes to one departure slot with arrivals held. TRN103 still requires its own movement release.",
+          "eventTime": 303.0,
+          "receiptTime": 305.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "low-visibility restriction active with a single departure slot and arrivals held"
+            }
+          ]
+        },
+        {
+          "id": "Q015",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-tower",
+          "message": "The exercise tower confirms low-visibility restrictions. The runway plan changes to one departure slot with arrivals held. TRN102 still requires its own movement release.",
+          "eventTime": 303.0,
+          "receiptTime": 305.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "low-visibility restriction active with a single departure slot and arrivals held"
+            }
+          ]
+        },
+        {
+          "id": "Q026",
+          "aircraftId": "A4",
+          "flightInstance": "TRN104",
+          "source": "exercise-tower",
+          "message": "The exercise tower confirms low-visibility restrictions. The runway plan changes to one departure slot with arrivals held. TRN104 still requires its own movement release.",
+          "eventTime": 303.0,
+          "receiptTime": 305.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "low-visibility restriction active with a single departure slot and arrivals held"
+            }
+          ]
+        },
+        {
+          "id": "Q014",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-sequencing",
+          "message": "TRN102 is waiting in the arrival queue outside the airport view.",
+          "eventTime": 345.0,
+          "receiptTime": 351.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "waiting in the arrival queue outside the airport view"
+            }
+          ]
+        },
+        {
+          "id": "Q016",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-sequencing",
+          "message": "The sequencing estimate for TRN102 is now 13:00 scenario time or later. The estimate does not confirm a runway slot or movement release.",
+          "eventTime": 355.0,
+          "receiptTime": 357.0,
+          "facts": [
+            {
+              "property": "route",
+              "value": "revised arrival estimate at or after 13:00 scenario time",
+              "supersedes": [
+                "Q013:route"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q017",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-sequencing",
+          "message": "Sequencing holds TRN102 in the arrival queue. TRN103 still occupies Stand B, and limited runway sequencing remains active.",
+          "eventTime": 360.0,
+          "receiptTime": 362.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "arrival held with Stand B occupied by TRN103",
+              "supersedes": [
+                "Q015:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q007",
+          "aircraftId": "A3",
+          "flightInstance": "TRN103",
+          "source": "exercise-sequencing",
+          "message": "TRN103 is waiting at its stand in the departure queue.",
+          "eventTime": 380.0,
+          "receiptTime": 384.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "waiting at its stand in the departure queue"
+            }
+          ]
+        },
+        {
+          "id": "Q009",
+          "aircraftId": "A3",
+          "flightInstance": "TRN103",
+          "source": "exercise-sequencing",
+          "message": "The sequencing estimate for TRN103 is now 09:10 scenario time or later. The estimate does not confirm a runway slot or movement release.",
+          "eventTime": 388.0,
+          "receiptTime": 390.0,
+          "facts": [
+            {
+              "property": "route",
+              "value": "revised departure estimate at or after 09:10 scenario time",
+              "supersedes": [
+                "Q006:route"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q025",
+          "aircraftId": "A4",
+          "flightInstance": "TRN104",
+          "source": "exercise-sequencing",
+          "message": "TRN104 is waiting in the arrival queue outside the airport view.",
+          "eventTime": 410.0,
+          "receiptTime": 415.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "waiting in the arrival queue outside the airport view"
+            }
+          ]
+        },
+        {
+          "id": "Q027",
+          "aircraftId": "A4",
+          "flightInstance": "TRN104",
+          "source": "exercise-sequencing",
+          "message": "The sequencing estimate for TRN104 is now 13:00 scenario time or later. The estimate does not confirm a runway slot or movement release.",
+          "eventTime": 419.0,
+          "receiptTime": 421.0,
+          "facts": [
+            {
+              "property": "route",
+              "value": "revised arrival estimate at or after 13:00 scenario time",
+              "supersedes": [
+                "Q024:route"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q010",
+          "aircraftId": "A3",
+          "flightInstance": "TRN103",
+          "source": "exercise-tower",
+          "message": "The exercise tower authorises the next departure movement for TRN103 via Runway 09. TRN103 may push back and taxi for this departure sequence.",
+          "eventTime": 549.0,
+          "receiptTime": 550.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "exercise departure released for Runway 09",
+              "supersedes": [
+                "Q008:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q011",
+          "aircraftId": "A3",
+          "flightInstance": "TRN103",
+          "source": "exercise-ground-control",
+          "message": "TRN103 begins pushback from Stand B.",
+          "eventTime": 550.0,
+          "receiptTime": 552.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "pushback from Stand B",
+              "supersedes": [
+                "Q007:movement_status"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q019",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-stand-planning",
+          "message": "Stand Planning confirms TRN103 moved clear of Stand B. TRN102 now has an available stand and still awaits its runway release.",
+          "eventTime": 592.5,
+          "receiptTime": 594.5,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "Stand B now available, arrival release still awaited",
+              "supersedes": [
+                "Q015:movement_condition",
+                "Q017:movement_condition",
+                "Q018:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q020",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-tower",
+          "message": "The exercise tower confirms the low-visibility restriction has lifted. Runway 09 resumes shared arrivals and departures. The remaining arrival queue still needs sequencing, and TRN102 still awaits its own runway movement release.",
+          "eventTime": 748.0,
+          "receiptTime": 750.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "low-visibility restriction lifted, flight-specific release still awaited",
+              "supersedes": [
+                "Q015:movement_condition",
+                "Q017:movement_condition",
+                "Q018:movement_condition",
+                "Q019:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q028",
+          "aircraftId": "A4",
+          "flightInstance": "TRN104",
+          "source": "exercise-tower",
+          "message": "The exercise tower confirms the low-visibility restriction has lifted. Runway 09 resumes shared arrivals and departures. The remaining arrival queue still needs sequencing, and TRN104 still awaits its own runway movement release.",
+          "eventTime": 748.0,
+          "receiptTime": 750.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "low-visibility restriction lifted, flight-specific release still awaited",
+              "supersedes": [
+                "Q026:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q012",
+          "aircraftId": "A3",
+          "flightInstance": "TRN103",
+          "source": "exercise-tower",
+          "message": "TRN103 has departed Runway 09 and is climbing.",
+          "eventTime": 802.984,
+          "receiptTime": 804.984,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "departed Runway 09 and climbing",
+              "supersedes": [
+                "Q007:movement_status",
+                "Q011:movement_status"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q021",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-tower",
+          "message": "The exercise tower authorises the next arrival movement for TRN102 via Runway 09. Stand B is reserved for its arrival.",
+          "eventTime": 822.0,
+          "receiptTime": 823.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "exercise arrival released for Runway 09",
+              "supersedes": [
+                "Q015:movement_condition",
+                "Q017:movement_condition",
+                "Q018:movement_condition",
+                "Q019:movement_condition",
+                "Q020:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q018",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-sequencing",
+          "message": "Sequencing lists Stand B as occupied by TRN103. No runway slot is assigned to TRN102.",
+          "eventTime": 490.0,
+          "receiptTime": 827.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "Stand B occupied with no slot for TRN102",
+              "supersedes": [
+                "Q015:movement_condition",
+                "Q017:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q022",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-tower",
+          "message": "TRN102 has landed and is rolling out on Runway 09.",
+          "eventTime": 837.0,
+          "receiptTime": 839.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "landed on Runway 09 and rolling out",
+              "supersedes": [
+                "Q014:movement_status"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q023",
+          "aircraftId": "A2",
+          "flightInstance": "TRN102",
+          "source": "exercise-ground-control",
+          "message": "TRN102 has parked at Stand B.",
+          "eventTime": 992.258,
+          "receiptTime": 994.258,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "parked at Stand B",
+              "supersedes": [
+                "Q014:movement_status",
+                "Q022:movement_status"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q029",
+          "aircraftId": "A4",
+          "flightInstance": "TRN104",
+          "source": "exercise-tower",
+          "message": "The exercise tower authorises the next arrival movement for TRN104 via Runway 09. Stand A is reserved for its arrival.",
+          "eventTime": 1012.0,
+          "receiptTime": 1013.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "exercise arrival released for Runway 09",
+              "supersedes": [
+                "Q026:movement_condition",
+                "Q028:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q030",
+          "aircraftId": "A4",
+          "flightInstance": "TRN104",
+          "source": "exercise-tower",
+          "message": "TRN104 has landed and is rolling out on Runway 09.",
+          "eventTime": 1027.0,
+          "receiptTime": 1029.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "landed on Runway 09 and rolling out",
+              "supersedes": [
+                "Q025:movement_status"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q031",
+          "aircraftId": "A4",
+          "flightInstance": "TRN104",
+          "source": "exercise-ground-control",
+          "message": "TRN104 has parked at Stand A.",
+          "eventTime": 1192.258,
+          "receiptTime": 1194.258,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "parked at Stand A",
+              "supersedes": [
+                "Q025:movement_status",
+                "Q030:movement_status"
+              ]
+            }
+          ]
+        }
+      ],
+      "forecasts": [
+        {
+          "cutoff": 465,
+          "payload": {
+            "kind": "weatherQueue",
+            "basis": "Current requests only. Each opportunity assumes the runway is available then.",
+            "branches": [
+              {
+                "id": "current",
+                "assumption": "One departure opportunity in two minutes",
+                "cutoff": 465,
+                "horizonSeconds": 420,
+                "reportIds": [
+                  "q01-initial-capacity",
+                  "q01-initial-stand-A",
+                  "q01-initial-stand-B",
+                  "Q002",
+                  "q01-observed-stand-clear-TRN101",
+                  "q01-observed-start-TRN101",
+                  "q01-observed-vacate-TRN101",
+                  "Q008",
+                  "Q014",
+                  "Q007",
+                  "Q025"
+                ],
+                "queues": {
+                  "arrival": {
+                    "waitingNow": 2,
+                    "waitingAtHorizon": 2,
+                    "meanElapsedWaitSeconds": 502.0
+                  },
+                  "departure": {
+                    "waitingNow": 1,
+                    "waitingAtHorizon": 0,
+                    "meanElapsedWaitSeconds": 201.0
+                  }
+                },
+                "movements": [
+                  {
+                    "flight": "TRN103",
+                    "direction": "departure",
+                    "serviceStart": 585,
+                    "waitSeconds": 201
+                  }
+                ],
+                "waiting": [
+                  {
+                    "flight": "TRN102",
+                    "direction": "arrival",
+                    "limitingFactor": "No eligible runway opportunity"
+                  },
+                  {
+                    "flight": "TRN104",
+                    "direction": "arrival",
+                    "limitingFactor": "No eligible runway opportunity"
+                  }
+                ],
+                "remainingQuota": null,
+                "runwayOccupiedAtCutoff": false
+              },
+              {
+                "id": "additional",
+                "assumption": "One departure opportunity in two minutes, plus one shared opportunity after 300 seconds",
+                "cutoff": 465,
+                "horizonSeconds": 420,
+                "reportIds": [
+                  "q01-initial-capacity",
+                  "q01-initial-stand-A",
+                  "q01-initial-stand-B",
+                  "Q002",
+                  "q01-observed-stand-clear-TRN101",
+                  "q01-observed-start-TRN101",
+                  "q01-observed-vacate-TRN101",
+                  "Q008",
+                  "Q014",
+                  "Q007",
+                  "Q025"
+                ],
+                "queues": {
+                  "arrival": {
+                    "waitingNow": 2,
+                    "waitingAtHorizon": 1,
+                    "meanElapsedWaitSeconds": 442.0
+                  },
+                  "departure": {
+                    "waitingNow": 1,
+                    "waitingAtHorizon": 0,
+                    "meanElapsedWaitSeconds": 201.0
+                  }
+                },
+                "movements": [
+                  {
+                    "flight": "TRN103",
+                    "direction": "departure",
+                    "serviceStart": 585,
+                    "waitSeconds": 201
+                  },
+                  {
+                    "flight": "TRN102",
+                    "direction": "arrival",
+                    "serviceStart": 765,
+                    "waitSeconds": 414
+                  }
+                ],
+                "waiting": [
+                  {
+                    "flight": "TRN104",
+                    "direction": "arrival",
+                    "limitingFactor": "No eligible runway opportunity"
+                  }
+                ],
+                "remainingQuota": null,
+                "runwayOccupiedAtCutoff": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "winter_surface_handover",
+      "title": "Snow on the west apron",
+      "duration": 3600,
+      "defaultAircraftId": "A1",
+      "aircraft": [
+        {
+          "id": "A1",
+          "flightInstance": "TRN101"
+        },
+        {
+          "id": "A2",
+          "flightInstance": "TRN102"
+        },
+        {
+          "id": "A3",
+          "flightInstance": "TRN103"
+        }
+      ],
+      "reports": [
+        {
+          "id": "Q001",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-airfield-operations",
+          "message": "Airfield Operations reports snow contamination on the west apron lane. TRN101 is held at Stand A.",
+          "eventTime": 14.0,
+          "receiptTime": 16.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "west apron lane held for reported snow contamination"
+            }
+          ]
+        },
+        {
+          "id": "Q002",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-airfield-operations",
+          "message": "The west apron lane is being treated. The ground movement hold remains active.",
+          "eventTime": 35.0,
+          "receiptTime": 37.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "west apron lane treatment underway and hold active",
+              "supersedes": [
+                "Q001:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q003",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-ground-handling",
+          "message": "Ground handling reports TRN101 de-icing outstanding. Aircraft turnaround readiness remains unconfirmed.",
+          "eventTime": 72.0,
+          "receiptTime": 74.0,
+          "facts": [
+            {
+              "property": "overall_readiness",
+              "value": "aircraft de-icing outstanding and turnaround readiness unconfirmed"
+            }
+          ]
+        },
+        {
+          "id": "Q004",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-stand-planning",
+          "message": "Stand Planning revises the off-block estimate for TRN101 to 06:30 scenario time. It remains an estimate.",
+          "eventTime": 91.0,
+          "receiptTime": 93.0,
+          "facts": [
+            {
+              "property": "tobt",
+              "value": "06:30 scenario time"
+            }
+          ]
+        },
+        {
+          "id": "Q005",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-airfield-operations",
+          "message": "The west apron lane treatment is complete. Inspection and a movement release are still pending.",
+          "eventTime": 126.0,
+          "receiptTime": 128.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "surface treatment complete, inspection and release pending",
+              "supersedes": [
+                "Q001:movement_condition",
+                "Q002:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q006",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-airfield-operations",
+          "message": "Airfield Operations reports that the treated west apron lane passed its inspection. Ground movement still requires a separate release.",
+          "eventTime": 228.0,
+          "receiptTime": 230.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "west apron lane inspection complete, movement release pending",
+              "supersedes": [
+                "Q001:movement_condition",
+                "Q002:movement_condition",
+                "Q005:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q007",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-ground-handling",
+          "message": "Ground handling confirms TRN101 de-icing is complete. The aircraft turnaround readiness check is still pending.",
+          "eventTime": 289.0,
+          "receiptTime": 291.0,
+          "facts": [
+            {
+              "property": "overall_readiness",
+              "value": "aircraft de-icing complete, turnaround readiness still awaiting confirmation",
+              "supersedes": [
+                "Q003:overall_readiness"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q008",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-ground-handling",
+          "message": "Ground handling confirms the turnaround readiness check. TRN101 is ready for apron movement when released.",
+          "eventTime": 329.0,
+          "receiptTime": 331.0,
+          "facts": [
+            {
+              "property": "overall_readiness",
+              "value": "turnaround check confirms ready for apron movement",
+              "supersedes": [
+                "Q003:overall_readiness",
+                "Q007:overall_readiness"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q009",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-ground-control",
+          "message": "Ground control releases TRN101 to use the west apron lane to the staging point. No runway or takeoff clearance is reported.",
+          "eventTime": 407.0,
+          "receiptTime": 409.0,
+          "facts": [
+            {
+              "property": "movement_condition",
+              "value": "TRN101 released to use the west apron lane for ground movement",
+              "supersedes": [
+                "Q001:movement_condition",
+                "Q002:movement_condition",
+                "Q005:movement_condition",
+                "Q006:movement_condition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q010",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-ground-control",
+          "message": "TRN101 has begun pushback from Stand A.",
+          "eventTime": 418.0,
+          "receiptTime": 420.0,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "pushback from Stand A"
+            }
+          ]
+        },
+        {
+          "id": "Q011",
+          "aircraftId": "A1",
+          "flightInstance": "TRN101",
+          "source": "exercise-ground-control",
+          "message": "TRN101 is stopped at the apron staging point.",
+          "eventTime": 479.068,
+          "receiptTime": 481.068,
+          "facts": [
+            {
+              "property": "movement_status",
+              "value": "stopped at the apron staging point",
+              "supersedes": [
+                "Q010:movement_status"
+              ]
+            }
+          ]
+        }
+      ],
+      "forecasts": []
+    }
+  ]
+}

@@ -2,17 +2,37 @@
 
 [![Checks](https://github.com/MayFairMI6/apron-lens/actions/workflows/checks.yml/badge.svg)](https://github.com/MayFairMI6/apron-lens/actions/workflows/checks.yml)
 
-AirfieldLens is a smartphone AR research prototype investigating how an assistant
-maintains shared context when users refer to objects, correct earlier intent,
-and receive new information between conversational turns. Aviation is the
-application domain: moving aircraft, flight rotations and changing stand reports
-provide a controlled environment for studying spatial and temporal context.
+AirfieldLens is a smartphone AR research prototype for reviewing airport
+surface incidents. **Select a place on paper and recover what the reviewer
+observed, which flight they meant, and what the tower knew at that moment.**
+
+## Printed-map incident review
+
+- **Locate an observation.** Tap the runway or neighboring taxiway in the
+  phone's camera view. A note keeps that location, the selected flight and
+  replay time. Select the same area again to recover the observation.
+- **Reconstruct what was known.** The assistant can cite reports received by
+  the selected moment, ask which subject the reviewer means, or wait for a
+  report. The iPhone companion uses local rules and bundled exercise data.
+- **Distinguish two real runways.** In a separate virtual-camera experiment
+  on the official Heathrow chart, all 42 test taps across six views were
+  classified correctly, including taps rejected between 09L and 09R. The
+  iPhone companion uses the project's own diagram. Physical print tracking
+  on an iPhone still needs verification.
+
+[Run the iPhone Simulator walkthrough](ios/WeatherReplay/README.md)
+· [See runway selection in Simulator](ios/WeatherReplay/Verification/pointing-confirmation.png)
+· [Print the app's diagram](ios/WeatherReplay/Printable%20Airport%20Diagram.pdf)
+· [Inspect the Heathrow experiment](experiments/heathrow_chart_tracking/README.md)
+· [Read the class presentation](docs/AirfieldLens-Class-Presentation.pdf)
+
+## Unity application and research
 
 **AirfieldLens was previously called ApronLens.** The repository name and existing
 setup identifiers remain compatible; archived recordings and frozen results keep
 their original labels.
 
-The current application direction is **controller situational-awareness training**.
+The Unity application also supports **controller situational-awareness training**.
 Three original exercises cover an obstructed ground route, an occupied arrival stand and a changing
 departure estimate; a fourth covers fog restrictions. Each has a briefing, moving aircraft,
 a report-grounded assistant, three typed practice checkpoints with qualitative feedback

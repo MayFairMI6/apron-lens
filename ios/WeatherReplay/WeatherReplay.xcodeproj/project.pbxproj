@@ -1,0 +1,506 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03D8EA3CAF3B06E14370895F /* CameraPointing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05DD17FF748E966242478F75 /* CameraPointing.swift */; };
+		0C863DD0185386521513EF17 /* PointingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8126F732923AEC521A241CDC /* PointingUITests.swift */; };
+		24BD75722D0DC8F83A651EE5 /* virtual-camera-reacquire.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8A9660330594A9006A895AD9 /* virtual-camera-reacquire.jpg */; };
+		30BD3E81373CDCC1112DB174 /* virtual-camera-front.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E13DEE6B701DE943A0493C89 /* virtual-camera-front.jpg */; };
+		31162259B3878987C1AC71C8 /* LiveImageTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39C2BEC2196E3424ECF72B8D /* LiveImageTracker.swift */; };
+		3290F75B127FC95B315B8518 /* virtual-camera-manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = D63AFC385715BFBEFFF9E153 /* virtual-camera-manifest.json */; };
+		3E91C7E74E2BC8DACC1BAECA /* virtual-camera-partial-cover.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 120CF467B80013D522AFDA1D /* virtual-camera-partial-cover.jpg */; };
+		7C8036FBE9E384DDB9BD3198 /* WeatherReplayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FEBEA192546D717C1EF7D24 /* WeatherReplayApp.swift */; };
+		80F60056365A7065B0288420 /* virtual-camera-tilt.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3D3093FAC8A18204A34A251C /* virtual-camera-tilt.jpg */; };
+		8201C0560B42EABCBBDA6699 /* virtual-camera-away.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3C541D44BE3D186454171CA7 /* virtual-camera-away.jpg */; };
+		9B19802DCB81F2BCC2ED6986 /* VirtualCameraSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57E16B8E3C1420F20F878959 /* VirtualCameraSurface.swift */; };
+		AC9455E647A4E50C1C87BE9A /* WeatherReplayCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4A3441874ABED7285B00AB43 /* WeatherReplayCore */; };
+		B421C77E314969E5E1CA7965 /* virtual-camera-near.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E1A8DE74F493256AEADA620D /* virtual-camera-near.jpg */; };
+		CA2CC7C266A80A2081B9DB34 /* WeatherApron.png in Resources */ = {isa = PBXBuildFile; fileRef = E1A6B7467D5DD186B6E48CC8 /* WeatherApron.png */; };
+		DCDCDD2B860753302BF5E665 /* WeatherReplay.json in Resources */ = {isa = PBXBuildFile; fileRef = 121D4DB58AF6CDE460BE7D21 /* WeatherReplay.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5185C6FD5C467DBDB5F7C9C2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2E104D862753F6192F6466E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55BB3CAF1E17CA7C19B75AAA;
+			remoteInfo = WeatherReplay;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05DD17FF748E966242478F75 /* CameraPointing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPointing.swift; sourceTree = "<group>"; };
+		120CF467B80013D522AFDA1D /* virtual-camera-partial-cover.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "virtual-camera-partial-cover.jpg"; sourceTree = "<group>"; };
+		121D4DB58AF6CDE460BE7D21 /* WeatherReplay.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = WeatherReplay.json; sourceTree = "<group>"; };
+		1AB079767D9E188C4EB25F22 /* WeatherReplay.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WeatherReplay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		39C2BEC2196E3424ECF72B8D /* LiveImageTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveImageTracker.swift; sourceTree = "<group>"; };
+		3C541D44BE3D186454171CA7 /* virtual-camera-away.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "virtual-camera-away.jpg"; sourceTree = "<group>"; };
+		3D3093FAC8A18204A34A251C /* virtual-camera-tilt.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "virtual-camera-tilt.jpg"; sourceTree = "<group>"; };
+		3EAE357396393D23CCB7FF13 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		57E16B8E3C1420F20F878959 /* VirtualCameraSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualCameraSurface.swift; sourceTree = "<group>"; };
+		6FEBEA192546D717C1EF7D24 /* WeatherReplayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherReplayApp.swift; sourceTree = "<group>"; };
+		8126F732923AEC521A241CDC /* PointingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointingUITests.swift; sourceTree = "<group>"; };
+		8A9660330594A9006A895AD9 /* virtual-camera-reacquire.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "virtual-camera-reacquire.jpg"; sourceTree = "<group>"; };
+		B32DBC122DDA115F705A93E9 /* WeatherReplayUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WeatherReplayUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D63AFC385715BFBEFFF9E153 /* virtual-camera-manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "virtual-camera-manifest.json"; sourceTree = "<group>"; };
+		E13DEE6B701DE943A0493C89 /* virtual-camera-front.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "virtual-camera-front.jpg"; sourceTree = "<group>"; };
+		E1A6B7467D5DD186B6E48CC8 /* WeatherApron.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = WeatherApron.png; sourceTree = "<group>"; };
+		E1A8DE74F493256AEADA620D /* virtual-camera-near.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "virtual-camera-near.jpg"; sourceTree = "<group>"; };
+		F1BDF40503727A848E12798F /* WeatherReplay */ = {isa = PBXFileReference; lastKnownFileType = folder; name = WeatherReplay; path = .; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E0B6507385FE4B4F5B0CD286 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC9455E647A4E50C1C87BE9A /* WeatherReplayCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6243048E0D789AEBCB36E658 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				05DD17FF748E966242478F75 /* CameraPointing.swift */,
+				3EAE357396393D23CCB7FF13 /* Info.plist */,
+				39C2BEC2196E3424ECF72B8D /* LiveImageTracker.swift */,
+				57E16B8E3C1420F20F878959 /* VirtualCameraSurface.swift */,
+				6FEBEA192546D717C1EF7D24 /* WeatherReplayApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		71705228EB4C5CBEA2527ECB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1AB079767D9E188C4EB25F22 /* WeatherReplay.app */,
+				B32DBC122DDA115F705A93E9 /* WeatherReplayUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7EC12AED4BDF53E2ED007ABA = {
+			isa = PBXGroup;
+			children = (
+				6243048E0D789AEBCB36E658 /* App */,
+				D4528223BB373F58419A5C22 /* Packages */,
+				8C69F083AD39691DFF24D3E9 /* Resources */,
+				AEDD295AE3448A44BD203067 /* UITests */,
+				71705228EB4C5CBEA2527ECB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8C69F083AD39691DFF24D3E9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3C541D44BE3D186454171CA7 /* virtual-camera-away.jpg */,
+				E13DEE6B701DE943A0493C89 /* virtual-camera-front.jpg */,
+				D63AFC385715BFBEFFF9E153 /* virtual-camera-manifest.json */,
+				E1A8DE74F493256AEADA620D /* virtual-camera-near.jpg */,
+				120CF467B80013D522AFDA1D /* virtual-camera-partial-cover.jpg */,
+				8A9660330594A9006A895AD9 /* virtual-camera-reacquire.jpg */,
+				3D3093FAC8A18204A34A251C /* virtual-camera-tilt.jpg */,
+				E1A6B7467D5DD186B6E48CC8 /* WeatherApron.png */,
+				121D4DB58AF6CDE460BE7D21 /* WeatherReplay.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AEDD295AE3448A44BD203067 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				8126F732923AEC521A241CDC /* PointingUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		D4528223BB373F58419A5C22 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				F1BDF40503727A848E12798F /* WeatherReplay */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		55BB3CAF1E17CA7C19B75AAA /* WeatherReplay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A84031C962503198E8F644F9 /* Build configuration list for PBXNativeTarget "WeatherReplay" */;
+			buildPhases = (
+				639917B5641B8D65631E8E53 /* Sources */,
+				BEA161E6DFB5EED9B5C6D848 /* Resources */,
+				E0B6507385FE4B4F5B0CD286 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WeatherReplay;
+			packageProductDependencies = (
+				4A3441874ABED7285B00AB43 /* WeatherReplayCore */,
+			);
+			productName = WeatherReplay;
+			productReference = 1AB079767D9E188C4EB25F22 /* WeatherReplay.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6108A61E7139CAB07239B2D5 /* WeatherReplayUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B7BCA4509318F22693C0721 /* Build configuration list for PBXNativeTarget "WeatherReplayUITests" */;
+			buildPhases = (
+				6E2418424109F534455AF94F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D822659A18B450E1EB2FFD3D /* PBXTargetDependency */,
+			);
+			name = WeatherReplayUITests;
+			packageProductDependencies = (
+			);
+			productName = WeatherReplayUITests;
+			productReference = B32DBC122DDA115F705A93E9 /* WeatherReplayUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A2E104D862753F6192F6466E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					55BB3CAF1E17CA7C19B75AAA = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					6108A61E7139CAB07239B2D5 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = 55BB3CAF1E17CA7C19B75AAA;
+					};
+				};
+			};
+			buildConfigurationList = 1E35935D91E4298FFC889055 /* Build configuration list for PBXProject "WeatherReplay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7EC12AED4BDF53E2ED007ABA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2C1729B8915F31B8C2DBD3F7 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 71705228EB4C5CBEA2527ECB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				55BB3CAF1E17CA7C19B75AAA /* WeatherReplay */,
+				6108A61E7139CAB07239B2D5 /* WeatherReplayUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BEA161E6DFB5EED9B5C6D848 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA2CC7C266A80A2081B9DB34 /* WeatherApron.png in Resources */,
+				DCDCDD2B860753302BF5E665 /* WeatherReplay.json in Resources */,
+				8201C0560B42EABCBBDA6699 /* virtual-camera-away.jpg in Resources */,
+				30BD3E81373CDCC1112DB174 /* virtual-camera-front.jpg in Resources */,
+				3290F75B127FC95B315B8518 /* virtual-camera-manifest.json in Resources */,
+				B421C77E314969E5E1CA7965 /* virtual-camera-near.jpg in Resources */,
+				3E91C7E74E2BC8DACC1BAECA /* virtual-camera-partial-cover.jpg in Resources */,
+				24BD75722D0DC8F83A651EE5 /* virtual-camera-reacquire.jpg in Resources */,
+				80F60056365A7065B0288420 /* virtual-camera-tilt.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		639917B5641B8D65631E8E53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03D8EA3CAF3B06E14370895F /* CameraPointing.swift in Sources */,
+				31162259B3878987C1AC71C8 /* LiveImageTracker.swift in Sources */,
+				9B19802DCB81F2BCC2ED6986 /* VirtualCameraSurface.swift in Sources */,
+				7C8036FBE9E384DDB9BD3198 /* WeatherReplayApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E2418424109F534455AF94F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C863DD0185386521513EF17 /* PointingUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D822659A18B450E1EB2FFD3D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 55BB3CAF1E17CA7C19B75AAA /* WeatherReplay */;
+			targetProxy = 5185C6FD5C467DBDB5F7C9C2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1CE95B02A6F229CA1C825262 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.airfieldlens.WeatherReplayUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WeatherReplay;
+			};
+			name = Debug;
+		};
+		2B5FE9B49870DC745662E9D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.airfieldlens.WeatherReplay;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		339BA884785ACC2FD2F5F9A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.airfieldlens.WeatherReplay;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4F5E202AB29116C7EB5624CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		59220F6888542AB285DBF826 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.airfieldlens.WeatherReplayUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WeatherReplay;
+			};
+			name = Release;
+		};
+		B817BEBC0EE6328BCA1A6749 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1E35935D91E4298FFC889055 /* Build configuration list for PBXProject "WeatherReplay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F5E202AB29116C7EB5624CD /* Debug */,
+				B817BEBC0EE6328BCA1A6749 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5B7BCA4509318F22693C0721 /* Build configuration list for PBXNativeTarget "WeatherReplayUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1CE95B02A6F229CA1C825262 /* Debug */,
+				59220F6888542AB285DBF826 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A84031C962503198E8F644F9 /* Build configuration list for PBXNativeTarget "WeatherReplay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B5FE9B49870DC745662E9D5 /* Debug */,
+				339BA884785ACC2FD2F5F9A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		2C1729B8915F31B8C2DBD3F7 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4A3441874ABED7285B00AB43 /* WeatherReplayCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WeatherReplayCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A2E104D862753F6192F6466E /* Project object */;
+}

@@ -1,0 +1,23 @@
+pointing-photo.jpg: OK
+open-hand-photo.jpg: OK
+WeatherApron.png orientation=1 hands=0 detector=nil expected=yes
+WeatherApron.png orientation=6 hands=0 detector=nil expected=yes
+pointing-photo.jpg orientation=1 hands=0 detector=nil expected=no
+pointing-photo.jpg orientation=6 hands=0 detector=nil expected=no
+open-hand-photo.jpg orientation=1 hands=0 detector=nil expected=no
+open-hand-photo.jpg orientation=6 hands=0 detector=nil expected=no
+composite-runway-09-700.png orientation=1 hands=0 detector=nil expected=no
+composite-runway-09-700.png orientation=6 hands=0 detector=nil expected=no
+composite-parallel-taxiway-700.png orientation=1 hands=0 detector=nil expected=no
+composite-parallel-taxiway-700.png orientation=6 hands=0 detector=nil expected=no
+composite-west-apron-lane-700.png orientation=1 hands=0 detector=nil expected=no
+composite-west-apron-lane-700.png orientation=6 hands=0 detector=nil expected=no
+composite-outside-700.png orientation=1 hands=0 detector=nil expected=no
+composite-outside-700.png orientation=6 hands=0 detector=nil expected=no
+composite-taxiway-center-700.png orientation=1 hands=0 detector=nil expected=no
+composite-taxiway-center-700.png orientation=6 hands=0 detector=nil expected=no
+composite-taxiway-center-534.png orientation=1 hands=0 detector=nil expected=no
+composite-taxiway-center-534.png orientation=6 hands=0 detector=nil expected=no
+composite-taxiway-center-380.png orientation=1 hands=0 detector=nil expected=no
+composite-taxiway-center-380.png orientation=6 hands=0 detector=nil expected=no
+Primary fixture checks failed.
