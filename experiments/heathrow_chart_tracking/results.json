@@ -1,0 +1,116 @@
+{
+  "opencv_version": "5.1.0",
+  "expected_taps_per_visible_view": [
+    "09L",
+    "09L",
+    "09L",
+    "09R",
+    "09R",
+    "09R",
+    null
+  ],
+  "correct_taps": 42,
+  "tap_count": 42,
+  "views": [
+    {
+      "view": "Front",
+      "chart_found": true,
+      "max_projection_error_pixels": 0.27,
+      "selected": [
+        "09L",
+        "09L",
+        "09L",
+        "09R",
+        "09R",
+        "09R",
+        null
+      ],
+      "correct_taps": 7,
+      "tap_count": 7
+    },
+    {
+      "view": "Tilt",
+      "chart_found": true,
+      "max_projection_error_pixels": 0.39,
+      "selected": [
+        "09L",
+        "09L",
+        "09L",
+        "09R",
+        "09R",
+        "09R",
+        null
+      ],
+      "correct_taps": 7,
+      "tap_count": 7
+    },
+    {
+      "view": "Closer",
+      "chart_found": true,
+      "max_projection_error_pixels": 0.2,
+      "selected": [
+        "09L",
+        "09L",
+        "09L",
+        "09R",
+        "09R",
+        "09R",
+        null
+      ],
+      "correct_taps": 7,
+      "tap_count": 7
+    },
+    {
+      "view": "Shadow",
+      "chart_found": true,
+      "max_projection_error_pixels": 0.24,
+      "selected": [
+        "09L",
+        "09L",
+        "09L",
+        "09R",
+        "09R",
+        "09R",
+        null
+      ],
+      "correct_taps": 7,
+      "tap_count": 7
+    },
+    {
+      "view": "Partly covered",
+      "chart_found": true,
+      "max_projection_error_pixels": 0.21,
+      "selected": [
+        "09L",
+        "09L",
+        "09L",
+        "09R",
+        "09R",
+        "09R",
+        null
+      ],
+      "correct_taps": 7,
+      "tap_count": 7
+    },
+    {
+      "view": "Away",
+      "chart_found": false
+    },
+    {
+      "view": "Return",
+      "chart_found": true,
+      "max_projection_error_pixels": 0.2,
+      "selected": [
+        "09L",
+        "09L",
+        "09L",
+        "09R",
+        "09R",
+        "09R",
+        null
+      ],
+      "correct_taps": 7,
+      "tap_count": 7
+    }
+  ]
+}

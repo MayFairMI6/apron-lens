@@ -1,0 +1,50 @@
+name: WeatherReplay
+options:
+  bundleIdPrefix: org.airfieldlens
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  WeatherReplayCore:
+    path: .
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+targets:
+  WeatherReplay:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Resources
+        buildPhase: resources
+    dependencies:
+      - package: WeatherReplayCore
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: AirfieldLens
+        NSCameraUsageDescription: Locate the printed airfield diagram and attach your notes to its runway or apron lane.
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIRequiredDeviceCapabilities: [arm64, arkit]
+  WeatherReplayUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: WeatherReplay
+schemes:
+  WeatherReplay:
+    build:
+      targets:
+        WeatherReplay: all
+    test:
+      targets:
+        - WeatherReplayUITests

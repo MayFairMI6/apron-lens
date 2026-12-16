@@ -1,0 +1,23 @@
+pointing-photo.jpg: OK
+open-hand-photo.jpg: OK
+WeatherApron.png orientation=1 hands=0 detector=nil expected=yes
+WeatherApron.png orientation=6 hands=0 detector=nil expected=yes
+pointing-photo.jpg orientation=1 hands=1 raw_tip_confidence=0.9019 detector=(0.14216,0.13680) detector_confidence=0.9019 qualifies=yes expected=yes
+pointing-photo.jpg orientation=6 hands=1 raw_tip_confidence=0.9019 detector=(0.13680,0.85784) detector_confidence=0.9019 qualifies=yes expected=yes
+open-hand-photo.jpg orientation=1 hands=1 raw_tip_confidence=0.9038 detector=nil expected=yes
+open-hand-photo.jpg orientation=6 hands=1 raw_tip_confidence=0.9038 detector=nil expected=yes
+composite-runway-09-700.png orientation=1 hands=1 raw_tip_confidence=0.9019 detector=(0.50445,0.82137) detector_confidence=0.9019 qualifies=yes error_px=17.9 target=runway-09 expected=yes
+composite-runway-09-700.png orientation=6 hands=1 raw_tip_confidence=0.9004 detector=(0.82130,0.49553) detector_confidence=0.9004 qualifies=yes error_px=17.9 target=runway-09 expected=yes
+composite-parallel-taxiway-700.png orientation=1 hands=1 raw_tip_confidence=0.9053 detector=(0.48313,0.68099) detector_confidence=0.9053 qualifies=yes error_px=14.0 target=parallel-taxiway expected=yes
+composite-parallel-taxiway-700.png orientation=6 hands=1 raw_tip_confidence=0.9062 detector=(0.68103,0.51663) detector_confidence=0.9062 qualifies=yes error_px=14.4 target=parallel-taxiway expected=yes
+composite-west-apron-lane-700.png orientation=1 hands=1 raw_tip_confidence=0.8843 detector=(0.45552,0.53742) detector_confidence=0.8843 qualifies=yes error_px=13.8 target=west-apron-lane expected=yes
+composite-west-apron-lane-700.png orientation=6 hands=1 raw_tip_confidence=0.8848 detector=(0.53767,0.54442) detector_confidence=0.8848 qualifies=yes error_px=14.3 target=west-apron-lane expected=yes
+composite-outside-700.png orientation=1 hands=1 raw_tip_confidence=0.9126 detector=(0.78521,0.30655) detector_confidence=0.9126 qualifies=yes error_px=16.6 target=none expected=yes
+composite-outside-700.png orientation=6 hands=1 raw_tip_confidence=0.9136 detector=(0.30647,0.21478) detector_confidence=0.9136 qualifies=yes error_px=16.5 target=none expected=yes
+composite-taxiway-center-700.png orientation=1 hands=1 raw_tip_confidence=0.8921 detector=(0.48533,0.68458) detector_confidence=0.8921 qualifies=yes error_px=18.0 target=none expected=no
+composite-taxiway-center-700.png orientation=6 hands=1 raw_tip_confidence=0.8936 detector=(0.68408,0.51498) detector_confidence=0.8936 qualifies=yes error_px=16.9 target=parallel-taxiway expected=yes
+composite-taxiway-center-534.png orientation=1 hands=0 detector=nil expected=no
+composite-taxiway-center-534.png orientation=6 hands=0 detector=nil expected=no
+composite-taxiway-center-380.png orientation=1 hands=0 detector=nil expected=no
+composite-taxiway-center-380.png orientation=6 hands=0 detector=nil expected=no
+Primary fixture checks passed.

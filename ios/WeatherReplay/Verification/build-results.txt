@@ -1,0 +1,4 @@
+Unsigned generic physical iOS: BUILD SUCCEEDED
+Simulator: BUILD SUCCEEDED
+Physical camera acquisition/tap/loss/reacquisition: NOT TESTED (no paired iPhone).
+No physical installation claimed.
